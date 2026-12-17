@@ -1,0 +1,14 @@
+# data are rebuilt by the pipeline (see README)
+data/*
+!data/README.md
+# run outputs
+results/
+tables/
+logs/
+# unused reference copy of third-party code
+third_party/
+# local assistant notes
+CLAUDE.md
+__pycache__/
+*.pyc
+.pytest_cache/
